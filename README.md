@@ -92,7 +92,7 @@ The project involved loading and combining Sales, Invoice and Product datasets, 
 
 **Technology:** Python, Pandas, Matplotlib, Seaborn, Microsoft Fabric.
 
-**Project:** [View Online Sales EDA Notebook](ADD_YOUR_GITHUB_NOTEBOOK_LINK_HERE)
+**Project:** [View Online Sales EDA Notebook](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Exploratory%20Data%20Analysis%20(EDA)%20with%20Online%20Sales%20Dataset%20using%20Pandas%20and%20d%20Matplotlib_Seaborn.ipynb)
 
 ### 🗄️ 3. Game Development and Publishing Analysis – SQL Data Analysis
 
