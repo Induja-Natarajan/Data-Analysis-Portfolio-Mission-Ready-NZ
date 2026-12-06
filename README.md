@@ -138,11 +138,8 @@ Collaborated with a team to analyse international e-commerce sales data stored i
 
 **Key Skills:** Data Cleaning, Data Modelling, Product Analysis, Sales Analysis, Data Visualisation, Dashboard Development, Business Intelligence, Team Collaboration.
 
-**Project:** [View Power BI Dashboard](ADD_POWER_BI_PROJECT_LINK)
+**Project:** [View Power BI Dashboard](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Online%20Sales%20%20Retailer.pbix)
 
-**Dashboard Preview**
-
-![Power BI Product Analysis Dashboard](images/product-analysis-dashboard.webp)
 
 
 
