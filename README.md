@@ -220,8 +220,8 @@ An individual course project involving data preparation using Power Query, Pivot
 ## 🎓 Education
 
 - **AI-Powered Data Analyst Diploma**(2026-2027) – Mission Ready, New Zealand (In Progress)
-- **Master of Computer Applications (MCA)**(2012-2014)
-- **Bachelor of Science (BSc) in Computer Science**(2009-2012)
+- **Master of Computer Applications (MCA)**(2012-2014) - India
+- **Bachelor of Science (BSc) in Computer Science**(2009-2012) - India
 
 ---
 
