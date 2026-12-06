@@ -63,7 +63,7 @@ Collaborated with team members to analyse housing data and explore machine learn
 
 **Key Skills:** Data Loading, Data Inspection, Data Cleaning, Exploratory Data Analysis, Data Visualisation, Statistical Analysis, Correlation Analysis, Team Collaboration.
 
-**Project:** [View House Price Prediction Notebook]([ADD_HOUSE_PRICE_NOTEBOOK_LINK](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Predicting%20House%20Price%20with%20Multiple%20Linear%20Regression.ipynb))
+**Project:** [View House Price Prediction Notebook](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Predicting%20House%20Price%20with%20Multiple%20Linear%20Regression.ipynb)
 
 
 
@@ -192,9 +192,11 @@ An individual course project involving data preparation using Power Query, Pivot
 
 **Skills:** Data Cleaning, Power Query, PivotTables, Conditional Formatting, VLOOKUP, SUMIF, AVERAGEIF, COUNTIF, SUMPRODUCT, Data Analysis.
 
-**Technology:** Microsoft Excel, Power Query.
+**Technology:** Microsoft Excel, Power Query.                                                  
 
 **Project:** [View Airline Social Media Analysis Workbook](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Airline%20Social%20Media.xlsx)
+
+
 ---
 
 
