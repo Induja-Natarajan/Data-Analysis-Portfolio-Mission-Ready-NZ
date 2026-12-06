@@ -12,9 +12,9 @@ Welcome to my Data Analytics Portfolio! This repository contains my practical pr
 - [My Projects](#my-projects)
   - [Python Projects](#python-projects)
     - [House Price Prediction](#house-price-prediction)
-    - [Retail Sales Exploratory Data Analysis](#retail-sales-exploratory-data-analysis)
+    - [Online Retail Sales Exploratory Data Analysis](#online-retail-sales-exploratory-data-analysis)
   - [SQL Project](#sql-project)
-    - [Video Game Sales and Review Analysis](#video-game-sales-and-review-analysis)
+    - [Game Development and Publishing Analysis](#game-development-and-publishing-analysis)
   - [Power BI Project](#power-bi-project)
     - [Online Retail Sales Dashboard](#online-retail-sales-dashboard)
   - [Excel Projects](#excel-projects)
@@ -42,50 +42,165 @@ I am continuously improving my skills through hands-on projects and practical le
 
 A collection of academic and practical projects demonstrating my experience with different data analytics tools and techniques.
 
-### 🐍 Python Projects
+### 🐍 1. Predicting House Prices 
 
-**1. House Price Prediction**
 
-- **Objective:** Predict house prices using property-related features.
-- **Activities:** Data exploration, data cleaning, correlation analysis and regression modelling.
-- **My Contribution:** Developed and evaluated regression models.
-- **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
-- **Outcome:** Compared Multiple Linear Regression and Random Forest and identified the better-performing model using RMSE.
-- **Project File:** [View Notebook](ADD_LINK_HERE)
 
-### 🗄️ SQL Projects
+**Project Overview**
 
-**2. Video Game Sales and Review Analysis**
+Collaborated with team members to analyse housing data and explore machine learning techniques for house price prediction.
 
-- **Objective:** Explore video game revenue and player engagement.
-- **Activities:** Data cleaning, table joins, aggregation, subqueries and revenue analysis.
-- **My Contribution:** Analysed game performance, genres, publishers and reviews.
-- **Tools:** MySQL, MySQL Workbench.
-- **Outcome:** Identified leading games, publishers and revenue-generating genres.
-- **Project File:** [View SQL Code](ADD_LINK_HERE)
+**My Contribution – Data Loading & Exploratory Data Analysis**
+- Loaded and explored the dataset using Python and Pandas.
+- Inspected data types and statistical summaries.
+- Checked missing values and assessed data quality.
+- Created histograms to understand data distributions.
+- Used scatter plots to explore relationships between property features and house prices.
+- Performed correlation analysis to identify important relationships.
+- Shared findings to support the team's Multiple Linear Regression and Random Forest modelling.
 
-### 📊 Power BI Projects
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Microsoft Fabric.
 
-**3. Online Retail Sales Dashboard**
+**Key Skills:** Data Loading, Data Inspection, Data Cleaning, Exploratory Data Analysis, Data Visualisation, Statistical Analysis, Correlation Analysis, Team Collaboration.
 
-- **Objective:** Develop an interactive dashboard to understand retail sales performance.
-- **Activities:** Data transformation, data modelling, DAX calculations and dashboard design.
-- **My Contribution:** Worked on product analysis.
-- **Tools:** Power BI, Power Query, DAX, Azure SQL.
-- **Outcome:** Created interactive reports to explore sales trends, products, countries and forecasting.
-- **Project File:** [View Power BI Report](ADD_LINK_HERE)
+**Project:** [View House Price Prediction Notebook](ADD_HOUSE_PRICE_NOTEBOOK_LINK)
 
-### 📗 Excel Projects
 
-**4. Sales Data Analysis**
 
-- **Objective:** Analyse sales transactions and identify business performance.
-- **Activities:** Data cleaning, Excel formulas, PivotTables and summary analysis.
-- **Tools:** Microsoft Excel, Power Query.
-- **Outcome:** Developed practical experience in organising, analysing and summarising business data.
-- **Project File:** [View Excel Workbook](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Online%20Sales%20%20Retailer.pbix)
 
 ---
+### 📊 2.Online Retail Sales – Exploratory Data Analysis (EDA)
+
+**Project Overview**
+
+Analysed retail sales transaction data using Python to understand sales performance, product categories and purchasing patterns.
+
+**Description**
+
+The project involved loading and combining Sales, Invoice and Product datasets, performing data cleaning and exploratory data analysis, and creating visualisations to identify trends, relationships and outliers.
+
+**Key Findings**
+
+- Analysed 83,277 sales records.
+- Quantity and Sales showed a strong positive correlation of 0.98.
+- Most transactions had relatively low sales values, with a few unusually high transactions.
+- Higher quantities generally resulted in higher sales.
+- Uncategorized products recorded the highest category sales in the analysis.
+- Sales trends showed changes over time, with some noticeable increases.
+
+**Skills:** Python, Pandas, Data Cleaning, Data Merging, Exploratory Data Analysis, Data Visualisation, Statistical Analysis, Correlation Analysis, GroupBy and Pivot Tables.
+
+**Technology:** Python, Pandas, Matplotlib, Seaborn, Microsoft Fabric.
+
+**Project:** [View Online Sales EDA Notebook](ADD_YOUR_GITHUB_NOTEBOOK_LINK_HERE)
+
+### 🗄️ 3. Game Development and Publishing Analysis – SQL Data Analysis
+
+
+
+**Project Overview**
+
+Collaborated with a team to analyse game development and publishing data using SQL, generating insights into games, publishers, revenue and player reviews.
+
+**My Contribution – Reviews & Engagement Analysis**
+- Analysed player review behaviour across games and genres.
+- Calculated review participation and English-language review percentages.
+- Investigated Helpful/Funny tag engagement.
+- Used SQL `INNER JOIN` to connect game description and review datasets using `game_id`.
+- Identified games and genres with different review participation and engagement levels.
+- Investigated data-quality issues, including invalid percentages exceeding 100%.
+- Contributed findings and recommendations to the final team presentation.
+
+**Tools:** SQL, MySQL Workbench
+
+**Key Skills:** SQL Queries, INNER JOINs, Data Cleaning, Data Aggregation, Engagement Analysis, Data Quality Validation, Anomaly Detection, Business Insights, Team Collaboration.
+
+**Project:** [View SQL Project](ADD_SQL_PROJECT_LINK)
+
+
+### 📊 4. Online  Retailer Sales Dashboard
+
+
+
+**Project Overview**
+
+Collaborated with a team to analyse international e-commerce sales data stored in Azure SQL and develop interactive Power BI dashboards.
+
+**My Contribution – Product Analysis**
+- Analysed product and category sales performance.
+- Developed Top 10 visualisations to identify highest-performing products and categories.
+- Contributed to data cleaning and data modelling.
+- Created interactive report features using slicers, bookmarks, filters, tooltips and page navigation.
+- Identified product categorisation gaps and sales trends.
+- Contributed to dashboard development and business insights.
+
+**Tools:** Microsoft Power BI, DAX, Azure SQL, Power Query.
+
+**Key Skills:** Data Cleaning, Data Modelling, Product Analysis, Sales Analysis, Data Visualisation, Dashboard Development, Business Intelligence, Team Collaboration.
+
+**Project:** [View Power BI Dashboard](ADD_POWER_BI_PROJECT_LINK)
+
+**Dashboard Preview**
+
+![Power BI Product Analysis Dashboard](images/product-analysis-dashboard.webp)
+
+
+
+---
+
+### 🛒5. Supermarket Sales Analysis
+
+**Project Overview**
+
+Analysed 1,003 supermarket transactions using Microsoft Excel to understand revenue, profit and customer purchasing behaviour.
+
+**Description**
+
+The project involved data cleaning, data preparation, handling missing values, formatting dates, using PivotTables and Excel formulas, and analysing sales performance across six product lines.
+
+**Key Findings**
+
+- Total Revenue: Approximately $322,967.
+- Total Gross Profit: Approximately $57,117.
+- Gross Profit Margin: 17.69%.
+- Highest Revenue: Food and Beverages.
+- Highest Gross Profit: Health and Beauty.
+- Members contributed 50.85% of sales, compared with 49.15% from Normal customers.
+
+**Skills:** Data Cleaning, Data Preparation, Data Analysis, Customer Analysis, Revenue Analysis, Profit Analysis, Profit Margin Analysis.
+
+**Technology:** Microsoft Excel, PivotTables, Excel Formulas.
+
+**Project:** [View Supermarket Sales Analysis Workbook](ADD_YOUR_GITHUB_EXCEL_FILE_LINK_HERE)
+
+
+
+### ✈️6. Airline Social Media Analysis
+
+**Project Overview**
+
+Analysed approximately 27,000 airline social media posts and replies to understand when and how people post about airlines and their engagement patterns.
+
+**Description**
+
+An individual course project involving data preparation using Power Query, PivotTables, conditional formatting and Excel formulas. Analysed post activity, user engagement, content quality and customer interactions. The original data file is not published because it contains usernames and messages.
+
+**Key Findings**
+
+- Monday at 2 AM was the busiest time, with 464 posts and replies.
+- Saturday had the lowest share of activity at 9.34%.
+- Night-time posts recorded the highest number of high-status entries, with 8,492.
+- The top seven users generated 3,041 posts and replies.
+- Identified 23 duplicated Post IDs.
+
+**Skills:** Data Cleaning, Power Query, PivotTables, Conditional Formatting, VLOOKUP, SUMIF, AVERAGEIF, COUNTIF, SUMPRODUCT, Data Analysis.
+
+**Technology:** Microsoft Excel, Power Query.
+
+**Project:** [View Airline Social Media Analysis Workbook](ADD_YOUR_GITHUB_EXCEL_FILE_LINK_HERE)
+---
+
+
 
 ## 🛠️ Technical Skills
 
