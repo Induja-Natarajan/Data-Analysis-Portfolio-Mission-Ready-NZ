@@ -168,7 +168,7 @@ The project involved data cleaning, data preparation, handling missing values, f
 
 **Technology:** Microsoft Excel, PivotTables, Excel Formulas.
 
-**Project:** [View Supermarket Sales Analysis Workbook](ADD_YOUR_GITHUB_EXCEL_FILE_LINK_HERE)
+**Project:** [View Supermarket Sales Analysis Workbook](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Supermarket%20Analysis%20.XLxs.xlsx)
 
 
 
