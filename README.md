@@ -228,7 +228,7 @@ An individual course project involving data preparation using Power Query, Pivot
 ## 📬 Connect With Me
 
 - **LinkedIn:** [My LinkedIn Profile](linkedin.com/in/induja-natarajan-b7b41578)
-- **Gmail:** [indujan14@gmail.com]
+- **Gmail:** indujan14@gmail.com
 
 ### 🌱 My Learning Journey
 
