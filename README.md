@@ -1,2 +1,2 @@
-# sql-game-analysis
-SQL analysis of game development, publishing, revenue and player reviews.
+# Data- Analysis- Portfolio- Mission Ready -NZ
+Data Analytics Projects Completed During the Mission Ready NZ Data Analyst Programme
