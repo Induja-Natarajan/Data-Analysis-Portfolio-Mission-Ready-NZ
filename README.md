@@ -219,18 +219,16 @@ An individual course project involving data preparation using Power Query, Pivot
 
 ## 🎓 Education
 
-- **AI-Powered Data Analyst Diploma** – Mission Ready, New Zealand (In Progress)
-- **Master of Computer Applications (MCA)**
-- **Bachelor of Science (BSc) in Computer Science**
+- **AI-Powered Data Analyst Diploma**(2026-2027) – Mission Ready, New Zealand (In Progress)
+- **Master of Computer Applications (MCA)**(2012-2014)
+- **Bachelor of Science (BSc) in Computer Science**(2009-2012)
 
 ---
 
 ## 📬 Connect With Me
 
 - **LinkedIn:** [My LinkedIn Profile](linkedin.com/in/induja-natarajan-b7b41578)
-- **GitHub:** [My GitHub Profile](https://github.com/Induja-Natarajan)
-
----
+- **Gmail:** [indujan14@gmail.com]
 
 ### 🌱 My Learning Journey
 
