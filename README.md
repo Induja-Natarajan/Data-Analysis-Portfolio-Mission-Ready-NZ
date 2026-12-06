@@ -83,7 +83,7 @@ A collection of academic and practical projects demonstrating my experience with
 - **Activities:** Data cleaning, Excel formulas, PivotTables and summary analysis.
 - **Tools:** Microsoft Excel, Power Query.
 - **Outcome:** Developed practical experience in organising, analysing and summarising business data.
-- **Project File:** [View Excel Workbook](ADD_LINK_HERE)
+- **Project File:** [View Excel Workbook](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Online%20Sales%20%20Retailer.pbix)
 
 ---
 
