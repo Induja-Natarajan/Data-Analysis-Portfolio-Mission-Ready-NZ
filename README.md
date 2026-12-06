@@ -115,7 +115,7 @@ Collaborated with a team to analyse game development and publishing data using S
 
 **Key Skills:** SQL Queries, INNER JOINs, Data Cleaning, Data Aggregation, Engagement Analysis, Data Quality Validation, Anomaly Detection, Business Insights, Team Collaboration.
 
-**Project:** [View SQL Project](ADD_SQL_PROJECT_LINK)
+**Project:** [View SQL Project](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Game%20Analysis.sql)
 
 
 ### 📊 4. Online  Retailer Sales Dashboard
