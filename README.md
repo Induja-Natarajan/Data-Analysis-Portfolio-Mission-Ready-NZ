@@ -26,7 +26,7 @@ Welcome to my Data Analytics Portfolio! This repository contains my practical pr
 
 ---
 
-##  About Me
+## 👩‍💻 About Me
 
 I am a Computer Science graduate with a Master of Computer Applications (MCA) and a Bachelor of Science in Computer Science.
 
