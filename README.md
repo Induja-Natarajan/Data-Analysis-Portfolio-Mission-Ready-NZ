@@ -8,7 +8,7 @@ Welcome to my Data Analytics Portfolio! This repository contains my practical pr
 
 ## 📌 Table of Contents
 
-- [About Me](#about-me)
+- [About Me](#-about-me)
 - [My Projects](#my-projects)
   - [Python Projects](#python-projects)
     - [House Price Prediction](#house-price-prediction)
