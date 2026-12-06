@@ -194,7 +194,7 @@ An individual course project involving data preparation using Power Query, Pivot
 
 **Technology:** Microsoft Excel, Power Query.
 
-**Project:** [View Airline Social Media Analysis Workbook](ADD_YOUR_GITHUB_EXCEL_FILE_LINK_HERE)
+**Project:** [View Airline Social Media Analysis Workbook](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Airline%20Social%20Media.xlsx)
 ---
 
 
