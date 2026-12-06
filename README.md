@@ -63,7 +63,7 @@ Collaborated with team members to analyse housing data and explore machine learn
 
 **Key Skills:** Data Loading, Data Inspection, Data Cleaning, Exploratory Data Analysis, Data Visualisation, Statistical Analysis, Correlation Analysis, Team Collaboration.
 
-**Project:** [View House Price Prediction Notebook](ADD_HOUSE_PRICE_NOTEBOOK_LINK)
+**Project:** [View House Price Prediction Notebook]([ADD_HOUSE_PRICE_NOTEBOOK_LINK](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Predicting%20House%20Price%20with%20Multiple%20Linear%20Regression.ipynb))
 
 
 
