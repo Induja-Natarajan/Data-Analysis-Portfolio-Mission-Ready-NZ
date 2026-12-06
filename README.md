@@ -8,7 +8,7 @@ Welcome to my Data Analytics Portfolio! This repository contains my practical pr
 
 ## 📌 Contents
 
-- [About Me](#about-me)(https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ#about-me)
+- [About Me](#about)
 - [My Projects](#my-projects)
   - [Python Projects](#python-projects)
   - [SQL Projects](#sql-projects)
