@@ -6,9 +6,9 @@ Welcome to my Data Analytics Portfolio! This repository contains my practical pr
 
 ---
 
-## 📌 Contents
+## 📌 Table of Contents
 
-- [About Me](#about)
+- [About Me](#about-me)
 - [My Projects](#my-projects)
   - [Python Projects](#python-projects)
   - [SQL Projects](#sql-projects)
