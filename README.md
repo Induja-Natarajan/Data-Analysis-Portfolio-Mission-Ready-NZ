@@ -10,9 +10,8 @@ Welcome to my Data Analytics Portfolio! This repository contains my practical pr
 
 - [About Me](#about-me)
 - [My Projects](#my-projects)
-  - [Python Projects](#python-projects)
-    - [House Price Prediction](#house-price-prediction)
-    - [Online Retail Sales Exploratory Data Analysis](#online-retail-sales-exploratory-data-analysis)
+    - [House Price Prediction - Python]-(#house-price-prediction- Python)
+    - [Online Retail Sales Exploratory Data Analysis - Python](#online-retail-sales-exploratory-data-analysis - python)
   - [SQL Project](#sql-project)
     - [Game Development and Publishing Analysis](#game-development-and-publishing-analysis)
   - [Power BI Project](#power-bi-project)
@@ -26,7 +25,7 @@ Welcome to my Data Analytics Portfolio! This repository contains my practical pr
 
 ---
 
- 👩‍💻## About Me
+## 👩‍💻 About Me
 
 I am a Computer Science graduate with a Master of Computer Applications (MCA) and a Bachelor of Science in Computer Science.
 
