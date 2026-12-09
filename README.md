@@ -10,8 +10,8 @@ Welcome to my Data Analytics Portfolio! This repository contains my practical pr
 
 - [About Me](#about-me)
 - [My Projects](#my-projects)
-    - [House Price Prediction - Python]-(#house-price-prediction- Python)
-    - [Online Retail Sales Exploratory Data Analysis - Python](#online-retail-sales-exploratory-data-analysis - python)
+    - [House Price Prediction]-(#house-price-prediction)
+    - [Online Retail Sales Exploratory Data Analysis](#online-retail-sales-exploratory-data-analysis)
   - [SQL Project](#sql-project)
     - [Game Development and Publishing Analysis](#game-development-and-publishing-analysis)
   - [Power BI Project](#power-bi-project)
