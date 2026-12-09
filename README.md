@@ -4,7 +4,6 @@
 
 Welcome to my Data Analytics Portfolio! This repository contains my practical projects, technical skills and learning journey as I develop my career in data analytics.
 
----
 
 ## 📌 Table of Contents
 
@@ -24,7 +23,7 @@ Welcome to my Data Analytics Portfolio! This repository contains my practical pr
 - [Education](#education)
 - [Connect With Me](#connect-with-me)
 
----
+
 
 ## 👩‍💻 About Me
 
@@ -36,7 +35,6 @@ I am interested in discovering patterns in data, solving analytical problems and
 
 I am continuously improving my skills through hands-on projects and practical learning.
 
----
 
 ## 📂 My Projects
 
@@ -68,9 +66,6 @@ Collaborated with team members to analyse housing data and explore machine learn
 **Project:** [View House Price Prediction Notebook](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Predicting%20House%20Price%20with%20Multiple%20Linear%20Regression.ipynb)
 
 
-
-
----
 ### 📊 2.Online Retail Sales Exploratory Data Analysis
 
 **Project Overview**
@@ -200,8 +195,6 @@ An individual course project involving data preparation using Power Query, Pivot
 **Project:** [View Airline Social Media Analysis Workbook](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Airline%20Social%20Media.xlsx)
 
 
----
-
 
 
 ## 🛠️ Technical Skills
@@ -218,7 +211,7 @@ An individual course project involving data preparation using Power Query, Pivot
 | Business Intelligence | DAX, KPIs, Dashboard Reporting |
 | Data Platforms | Microsoft Fabric, Azure SQL |
 
----
+
 
 ## 🎓 Education
 
@@ -226,7 +219,7 @@ An individual course project involving data preparation using Power Query, Pivot
 - **Master of Computer Applications (MCA)**(2012-2014) - India
 - **Bachelor of Science (BSc) in Computer Science**(2009-2012) - India
 
----
+
 
 ## 📬 Connect With Me
 
