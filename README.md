@@ -10,15 +10,16 @@ Welcome to my Data Analytics Portfolio! This repository contains my practical pr
 
 - [About Me](#about-me)
 - [My Projects](#my-projects)
-    - [House Price Prediction]-(#house-price-prediction)
+-  [Python Projects](#python-projects)
+    - [House Price Prediction](#house-price-prediction)
     - [Online Retail Sales Exploratory Data Analysis](#online-retail-sales-exploratory-data-analysis)
   - [SQL Project](#sql-project)
     - [Game Development and Publishing Analysis](#game-development-and-publishing-analysis)
   - [Power BI Project](#power-bi-project)
     - [Online Retail Sales Dashboard](#online-retail-sales-dashboard)
   - [Excel Projects](#excel-projects)
-    - [Airline Social Media Analysis](#airline-social-media-analysis)
     - [Supermarket Sales Analysis](#supermarket-sales-analysis)
+    - [Airline Social Media Analysis](#airline-social-media-analysis)
 - [Technical Skills](#technical-skills)
 - [Education](#education)
 - [Connect With Me](#connect-with-me)
@@ -41,7 +42,9 @@ I am continuously improving my skills through hands-on projects and practical le
 
 A collection of academic and practical projects demonstrating my experience with different data analytics tools and techniques.
 
-### 🐍 1. Predicting House Prices 
+##  Python Projects
+
+### 🐍 1. House Price Prediction
 
 
 
@@ -68,7 +71,7 @@ Collaborated with team members to analyse housing data and explore machine learn
 
 
 ---
-### 📊 2.Online Retail Sales – Exploratory Data Analysis (EDA)
+### 📊 2.Online Retail Sales Exploratory Data Analysis
 
 **Project Overview**
 
@@ -93,7 +96,9 @@ The project involved loading and combining Sales, Invoice and Product datasets, 
 
 **Project:** [View Online Sales EDA Notebook](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Exploratory%20Data%20Analysis%20(EDA)%20with%20Online%20Sales%20Dataset%20using%20Pandas%20and%20d%20Matplotlib_Seaborn.ipynb)
 
-### 🗄️ 3. Game Development and Publishing Analysis – SQL Data Analysis
+## SQL Project
+
+### 🗄️ 3. Game Development and Publishing Analysis
 
 
 
@@ -116,8 +121,10 @@ Collaborated with a team to analyse game development and publishing data using S
 
 **Project:** [View SQL Project](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Game%20Analysis.sql)
 
+## Power BI Project
 
-### 📊 4. Online  Retailer Sales Dashboard
+
+### 📊 4. Online Retail Sales Dashboard
 
 
 
@@ -139,10 +146,7 @@ Collaborated with a team to analyse international e-commerce sales data stored i
 
 **Project:** [View Power BI Dashboard](https://github.com/Induja-Natarajan/Data-Analysis-Portfolio-Mission-Ready-NZ/blob/main/Online%20Sales%20%20Retailer.pbix)
 
-
-
-
----
+## Excel Projects
 
 ### 🛒5. Supermarket Sales Analysis
 
